@@ -1,0 +1,13 @@
+{
+  "episodes": 30,
+  "action_rows": 144,
+  "families": {
+    "gui_form": 6,
+    "gui_choice": 6,
+    "gui_editor": 6,
+    "gui_calculator": 6,
+    "gui_checklist": 6
+  },
+  "source": "Actual Tk applications on isolated Xvfb display; real XTest input, captured PNGs, independent output hashes. Not real OSWorld/VirtualBox desktop sessions.",
+  "sha256": "d0be8b3b9c22116c9189c6802d7cd287c9d75f316ec1cdc70b6ddd887c9b27d7"
+}
