@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+    <key>CFBundleDisplayName</key>
+    <string>Horus</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>$(PRODUCT_NAME)</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeRole</key>
+            <string>Editor</string>
+            <key>CFBundleURLName</key>
+            <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>jarvismrb</string>
+            </array>
+        </dict>
+    </array>
+
+    <key>LSApplicationQueriesSchemes</key>
+    <array>
+        <string>fb-viewapp</string>
+    </array>
+
+    <key>UISupportedExternalAccessoryProtocols</key>
+    <array>
+        <string>com.meta.ar.wearable</string>
+    </array>
+
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>audio</string>
+        <string>bluetooth-peripheral</string>
+        <string>external-accessory</string>
+        <string>location</string>
+    </array>
+
+    <key>NSHomeKitUsageDescription</key>
+    <string>Horus discovers your Apple Home light devices only when requested, and can change a selected light on explicit command with a fresh HomeKit state check.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Horus uses the microphone for voice commands, explicit Meeting Notes, and optional room listening.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>Horus converts spoken commands and explicitly enabled meeting or room speech to text.</string>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>Horus connects to your Meta Ray-Ban glasses.</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Horus uses your location for location-based automations, travel context, destination search, route calculation, and active turn-by-turn navigation.</string>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>Horus uses background location only for explicitly configured geofences and while an active Horus turn-by-turn route needs continued guidance when the app is not on screen.</string>
+    <key>NSMotionUsageDescription</key>
+    <string>Horus can optionally use motion activity to provide on-device walking, running, cycling, driving, or stationary context.</string>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>Horus connects securely to your Horus agent running on your computer.</string>
+    <key>NSHealthShareUsageDescription</key>
+    <string>Horus can optionally read recent Apple Health heart rate, HRV, and sleep data as private assistant context. It does not write health data.</string>
+    <key>NSCalendarsFullAccessUsageDescription</key>
+    <string>Horus can optionally read calendars available on this iPhone so schedule questions can be answered locally without the PC.</string>
+    <key>NSCalendarsUsageDescription</key>
+    <string>Horus can optionally read calendars available on this iPhone so schedule questions can be answered locally without the PC.</string>
+    <key>NSRemindersFullAccessUsageDescription</key>
+    <string>Horus can optionally create Apple Reminders on this iPhone when you explicitly ask.</string>
+    <key>NSRemindersUsageDescription</key>
+    <string>Horus can optionally create Apple Reminders on this iPhone when you explicitly ask.</string>
+    <key>NSContactsUsageDescription</key>
+    <string>Horus can optionally look up your saved contacts and link explicitly enrolled Known People profiles to them.</string>
+
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsLocalNetworking</key>
+        <true/>
+    </dict>
+
+    <key>MWDAT</key>
+    <dict>
+        <key>AppLinkURLScheme</key>
+        <string>jarvismrb://</string>
+        <key>MetaAppID</key>
+        <string>0</string>
+    </dict>
+
+    <key>NSSupportsLiveActivities</key>
+    <true/>
+
+    <key>UILaunchScreen</key>
+    <dict/>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+</dict>
+</plist>

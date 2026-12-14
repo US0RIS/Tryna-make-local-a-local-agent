@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Never commit local OAuth credentials/tokens
+jarvis_google_credentials.json
+google_credentials.json
+google_token.json
+
+# Local editable-install metadata
+*.egg-info/
