@@ -1,0 +1,32 @@
+name: Import source repositories
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/import-sources.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Import public source snapshots
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p sources
+          for repo in Basalt-Harness Qwenomatic Local-Company Jarvis-for-MRB; do
+            git clone --quiet --depth 1 "https://github.com/US0RIS/${repo}.git" "/tmp/${repo}"
+            mkdir -p "sources/${repo}"
+            rsync -a --delete --exclude='.git/' "/tmp/${repo}/" "sources/${repo}/"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources
+          if ! git diff --cached --quiet; then
+            git commit -m "Import complete public source repository snapshots"
+            git push origin HEAD:main
+          fi
